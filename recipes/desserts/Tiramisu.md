@@ -11,14 +11,12 @@ but I've customized to my needs and through making it dozens of time.
 
 ![Tiramisú](media/tiramisu.jpg)
 
-Here's the recipe for 32 biscuits and 19g espresso doses
-
 Ingredients
 ===========
 
 * 56 Savoiardi biscuits. That will amount to 2 medium/large baking trays
 * 440g of coffee
-* ll20g of mascarpone cheese
+* 1120g of mascarpone cheese
 * 14 eggs
 * 220g of sugar
 * 14 drops saline solution (To make saline: dissolve 5g of salt in 20g of boiling water. Store in a dropper bottle.)
@@ -32,6 +30,7 @@ of coffee each) and 4-6 shots of espresso (depending on the final amount of
 liquid you get) until you reach the coffee liquid total. For this recipe this 
 is 840g of coffee, slightly less than half of it being cold water added after 
 to dilute it.
+
 Actual coffee is then 440g, and 400g water.
 
 Allow the coffee to cool completely before using it.
