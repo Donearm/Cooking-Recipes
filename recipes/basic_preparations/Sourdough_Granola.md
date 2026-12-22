@@ -64,7 +64,7 @@ Why not! For a super-chocoately granola, add 30 grams (about ⅓ cup) cocoa powd
 
 Yes! Try roughly chopped dates, prunes, dried apricots, or dried mango for more chewy sweetness. Roughly chopped banana chips or dried mulberries add a lovely sweet crunch; while freeze-dried blueberries, raspberries, or strawberries add a soft sweetness. Chopped candied ginger is also phenomenal in granola or spicy-sweet chewiness.
 
-## Sourdough Starter Discard Acts as a Binding Agent
+### Sourdough starter discard acts as a binding agent
 
 [![Oil, maple syrup, in sourdough discard granola](https://www.theperfectloaf.com/wp-content/uploads/2025/10/theperfectloaf_sourdough_discard_granola_rebecca_firkser-5.jpg)](https://www.theperfectloaf.com/wp-content/uploads/2025/10/theperfectloaf_sourdough_discard_granola_rebecca_firkser-5.jpg)
 
@@ -72,6 +72,6 @@ Oil helps the granola get crispy, maple syrup/honey brings sweetness, and sourdo
 
 Speaking of binding, while granola doesn’t *have* to have large clusters, it’s an especially delightful quality of a good one. Lots of sticky sweetener is typically needed to get the mess of nuts and seeds to hold together, but in the case of this granola, our [sourdough starter](https://www.theperfectloaf.com/7-easy-steps-making-incredible-sourdough-starter-scratch/) does a lot of the work. The flour-and-water mixture, along with maple syrup, coats the dry ingredients and helps them bond together. While you don’t want to add so much starter discard that the mixture starts to resemble a dough, 110 grams (½ cup) brings the mixture together just enough to form large clusters. Further, it helps the granola get crisp: just as a baked sourdough cracker will have a satisfying snap, once fully cooled, this granola will stay crisp for weeks.
 
-## Don’t Stir the Granola While Baking
+### Don't stir the granola while baking
 
 It has been well established that this granola is clumpy. The sourdough starter discard helps a great deal with this, as does the small amount of flax or chia seed. But another important factor here is avoiding the temptation to stir the granola as it bakes. While many granola recipes may say it’s important to stir to ensure even browning, there’s really no risk here. As long as the granola is divided between two sheet pans into a very thin layer, you’ll find an evenly baked treat that, once fully cooled, can be lifted into giant pieces. And then, of course, broken up into slightly smaller pieces for easier storage.
