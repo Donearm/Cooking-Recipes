@@ -1,9 +1,8 @@
 ---
-title: "Miodownik"
-source: "https://aniagotuje.pl/przepis/miodownik-rosyjski"
+title: Miodownik
+source: https://aniagotuje.pl/przepis/miodownik-rosyjski
 img: media/miodovnik.jpg
-author:
-  - "[[Ania Gotuje]]"
+author: Ania Gotuje
 description: "Miodownik rosyjski to najlepsze ciasto miodowe z kremem kajmakowym jakie można zrobić. Przepis na miodownik jest bardzo dokładny i szczegółowy. To ciasto wymagające cierpliwości i czasu, ale jest tego warte."
 tags: honey, sugar, caramel
 ---
