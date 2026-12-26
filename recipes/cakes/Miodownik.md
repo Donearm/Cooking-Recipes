@@ -50,7 +50,7 @@ W sprawdzonym garnku z grubym dnem, w którym nie przypalają się potrawy, umie
 
 ![Zestawione dwa etapy w jednym garnku. Najpierw cukier i kawałki masła znajdują się w ciemnej, płynnej bazie z miodu. Obok ta sama masa jest już jasna i mocno spieniona po dodaniu sody, mieszana białą łopatką.](https://cdn.aniagotuje.com/pictures/articles/2025/12/91538620-v-1080x650.jpg "Podgrzewanie miodu, masła i cukru")
 
-Krok 2: Ciasto: Dodaj żółtka i mąkę
+**Krok 2: Ciasto: Dodaj żółtka i mąkę**
 
 Po przestudzeniu masa nie będzie już tak „nabuzowana”. Dodawaj 1 żółtko i mieszaj masę szpatułką. W taki sposób dodaj wszystkie 6 żółtek, bardzo dokładnie oddzielonych od białek. Białek nie dodajemy do ciasta. Następnie zacznij wsypywać mąkę. Potrzebujesz łącznie 500 g mąki pszennej uniwersalnej lub ewentualnie tortowej. Sprawdzi się również mąka pszenna orkiszowa jasna, ale w jej przypadku dałabym na początek 450 g zamiast 500 g.
 
