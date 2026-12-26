@@ -4,6 +4,7 @@ source: http://ilovebake.pl/2016/10/19/sernik-jagodowy-pieczony-z-mrozonymi-jago
 img: media/sernik_jagodowy_pieczony.jpg
 tags: blueberry, cake, fruit, cream, oreo
 category: cake
+lang: pl
 ---
 
 Sernik jagodowy z mrożonymi jagodami idealny poza sezonem. Jeden z pyszniejszych serników na spodzie z ciastek oreo. Słodki, jagodowy i bardzo delikatny z lekkim kremem śmietankowym.
