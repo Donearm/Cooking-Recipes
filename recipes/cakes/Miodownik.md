@@ -9,6 +9,8 @@ tags: honey, sugar, caramel
 
 **Rosyjski miodownik** to ciasto wyjątkowe. Przepis wymaga cierpliwości i zaangażowania, ale efekt finalny jest wart tych godzin spędzonych przy pieczeniu miodowych blatów. Do tego krem zawsze się udaje.
 
+![Miodownik](media/miodownik.jpg)
+
 Ingredients
 ===========
 
