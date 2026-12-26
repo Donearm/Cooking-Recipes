@@ -14,11 +14,13 @@ Ingredients
 * 250gr flour
 * 1/2tsp baking soda
 * 1/2tsp salt
-* 113gr butter
-* 100gr sugar
-* 100gr brown sugar
+* 115gr butter
+* 50gr sugar
+* 50gr brown sugar
 * 2 eggs
 * 2 bananas
+* 1/2tsp vanilla extract
+* 1 tsp whisky/rhum
 * 100gr sourdough starter
 
 Preparation
@@ -30,7 +32,7 @@ In a medium bowl combine the flour, baking soda, and salt. Stir with a fork to c
 
 In a large bowl (or bowl of your stand mixer) add the butter and sugars. Mix on medium-high with a hand-held mixer until ingredients are fully incorporated, about 1-2 minutes.
 
-To the bowl add in the eggs, vanilla, and bananas. Mix very well until only a few lumps of banana remain. May need to scrape the bowl.
+To the bowl add in the eggs, vanilla, the alcohol and bananas. Mix very well until only a few lumps of banana remain. May need to scrape the bowl.
 
 Add in the flour mixture and the sourdough starter and stir gently by hand.
 
